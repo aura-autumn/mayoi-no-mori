@@ -1,6 +1,6 @@
 # Mayoi no Mori — Project Context
 *Last updated: June 2026*
-
+This project is getting a revamp. The world is moving fast, and a lot that we set out to do has been proven, new articles and new experiments will replace the current plan. Stay tuned!
 ---
 
 ## Origin
